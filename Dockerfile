@@ -9,4 +9,4 @@ RUN echo "deb [arch=$(dpkg --print-architecture) \
   $(lsb_release -cs) stable" > /etc/apt/sources.list.d/docker.list
 RUN apt-get update && apt-get install -y docker-ce-cli
 USER jenkins
-RUN jenkins-plugin-cli --plugins "blueocean:1.27.21 docker-workflow:632.vb_4b_d9336b_5ef"
+RUN jenkins-plugin-cli --plugins "blueocean:1.25.3 docker-workflow:1.28"
